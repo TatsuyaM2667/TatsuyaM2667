@@ -49,9 +49,7 @@
   <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TatsuyaM2667&theme=vue-dark&layout=compact" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TatsuyaM2667&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F0FF&line=FF6B9D&point=F7D794&area=true&area_color=00F0FF" width="99%" />
-</div>
+
 
 
 ![](https://github-readme-stats.shion.dev/api?username=TatsuyaM2667&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true) ![](https://streak-stats.demolab.com/?user=TatsuyaM2667&theme=blue_navy&hide_border=false)
